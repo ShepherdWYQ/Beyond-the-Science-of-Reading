@@ -21,11 +21,11 @@ next_title: "献词"
 
 ASCD · 美国弗吉尼亚州阿灵顿 · 2025 年 1 月
 
-## 关于本译本
+<h2 id="rights">关于本译本与版权</h2>
 
-**简体中文校订版 · 修订号 1.1**　[在线阅读与下载最新版](https://beyond-reading-science.wangyongqing.com/)
+**简体中文校订版 · 修订号 1.1**　[在线阅读与下载最新版](https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/)
 
-原著版权归 Natalie Wexler 及相关权利人所有。本译本由人工智能辅助翻译与校订，未经原出版社审定。项目旨在促进阅读科学与学习科学的教育交流，不代表原作者或出版社的官方立场。
+原著版权归 Natalie Wexler 及相关权利人所有。本译本为个人译稿，仅供学习参考，由人工智能辅助翻译与校订，未经原出版社审定。项目旨在促进阅读科学与学习科学的教育交流，不代表原作者或出版社的官方立场。
 
 - **翻译勘误**　请在 [GitHub Issues](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues) 注明章节、原书页码和修改建议。
 - **版权反馈**　如您认为本项目涉及您的合法权益，请通过[项目反馈入口](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues)联系维护者，注明相关页面。我们会及时核实，并视情况修订或下架。公开留言请勿附上身份证件、授权文件等敏感资料。

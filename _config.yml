@@ -1,11 +1,12 @@
 # Jekyll Configuration for GitHub Pages
 
 title: 超越阅读科学
-description: 娜塔莉·韦克斯勒《超越阅读科学：让读写教学与学习科学相结合》简体中文版，含九章正文、索引、学习指南与 PDF。
+description: 娜塔莉·韦克斯勒《超越阅读科学：让读写教学与学习科学相结合》个人简体中文译稿，仅供学习参考，含九章正文、索引、学习指南与 PDF。
 author: Natalie Wexler
 lang: zh-CN
-url: https://beyond-reading-science.wangyongqing.com
-baseurl: ""
+url: https://shepherdwyq.github.io
+baseurl: "/Beyond-the-Science-of-Reading"
+errata_url: "https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues/new?body=%E4%BD%8D%E7%BD%AE%EF%BC%88%E7%AB%A0%E8%8A%82%E3%80%81%E7%BD%91%E5%9D%80%E6%88%96%E9%A1%B5%E7%A0%81%EF%BC%89%0A%0A%E5%BD%93%E5%89%8D%E6%96%87%E5%AD%97%E6%88%96%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%0A%0A%E5%BB%BA%E8%AE%AE%E6%94%B9%E6%B3%95%E5%92%8C%E7%90%86%E7%94%B1%EF%BC%88%E5%A6%82%E6%9C%89%EF%BC%89%0A"
 plugins:
   - jekyll-feed
   - jekyll-sitemap
@@ -33,6 +34,7 @@ exclude:
   - .git
   - .gitignore
   - README.md
+  - CONTRIBUTING.md
   - translation-guide.md
   - PROJECT_STRUCTURE.md
   - DEPLOYMENT.md
@@ -54,9 +56,10 @@ navigation:
     url: /
   - title: 目录
     url: /SUMMARY.html
-  - title: 贡献指南
-    url: /CONTRIBUTING.html
-  - title: 翻译进度
+  - title: 译本说明
     url: /progress.html
   - title: 术语表
     url: /glossary.html
+
+# Public identifiers only. Leave blank to disable.
+google_verification: ""
