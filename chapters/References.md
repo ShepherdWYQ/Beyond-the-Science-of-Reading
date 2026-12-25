@@ -47,7 +47,7 @@ next_title: "索引"
 
 <p id="ref-13"><strong>13. 强有力的教学：释放学习科学的力量</strong> <span lang="en">Bain, P. M., &amp; Agarwal, P. K. (2019). Powerful teaching: Unleash the science of learning. Jossey-Bass.</span></p>
 
-<p id="ref-14"><strong>14. 数学成绩中的样例效应：一项元分析</strong> <span lang="en">Barbieri, C. A., Miller-Cotto, D., Clerjuste, S. N., &amp; Chawla, K. (2023). A meta-analysis of the worked examples effect on mathematics performance. Education Psychology Review, 35(11).</span></p>
+<p id="ref-14"><strong>14. 样例学习对数学成绩的影响：一项元分析</strong> <span lang="en">Barbieri, C. A., Miller-Cotto, D., Clerjuste, S. N., &amp; Chawla, K. (2023). A meta-analysis of the worked examples effect on mathematics performance. Education Psychology Review, 35(11).</span></p>
 
 <p id="ref-15"><strong>15. 美国教育成就倒退</strong> <span lang="en">Barshay, J. (2019). U.S. education achievement slides backwards. Hechinger Report. <a href="https://hechingerreport.org/u-s-education-achievement-slides-backwards">https://hechingerreport.org/u-s-education-achievement-slides-backwards</a></span></p>
 
@@ -55,7 +55,7 @@ next_title: "索引"
 
 <p id="ref-17"><strong>17. 美国的阅读问题：早在疫情之前，成绩就已下滑</strong> <span lang="en">Barshay, J., Flynn, H., Sheasley, C., Richman, T., Bazzaz, D., &amp; Griesbach, R. (2021). America’s reading problem: Scores were dropping even before the pandemic. Hechinger Report. <a href="https://hechingerreport.org/americas-reading-problem-scores-were-dropping-even-before-the-pandemic">https://hechingerreport.org/americas-reading-problem-scores-were-dropping-even-before-the-pandemic</a></span></p>
 
-<p id="ref-18"><strong>18. 从故事到判断：社会科教学与学习的四问法</strong> <span lang="en">Bassett, J., &amp; Shiffman, G. (2021). From story to judgment: The four question method for teaching and learning social studies. John Catt Educational.</span></p>
+<p id="ref-18"><strong>18. 从故事到判断：社会研究课的教与学的四问法</strong> <span lang="en">Bassett, J., &amp; Shiffman, G. (2021). From story to judgment: The four question method for teaching and learning social studies. John Catt Educational.</span></p>
 
 <p id="ref-19"><strong>19. 生成式人工智能可能损害学习</strong> <span lang="en">Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakci, O., &amp; Mariman, R. (2024). Generative AI can harm learning. Wharton School Research Paper. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4895486">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4895486</a></span></p>
 
@@ -93,7 +93,7 @@ next_title: "索引"
 
 <p id="ref-35"><strong>35. 阅读教学研习单元：三年级课例</strong> <span lang="en">Calkins L., Tolan, K., Mooney, J., Smith, K., &amp; Marron, A. (n.d.). Units of study for teaching reading, grade three sample sessions. Heinemann.</span></p>
 
-<p id="ref-36"><strong>36. 小蝙蝠斯黛拉露娜</strong> <span lang="en">Cannon, J. (1993). Stellaluna. Scholastic.</span></p>
+<p id="ref-36"><strong>36. 星月</strong> <span lang="en">Cannon, J. (1993). Stellaluna. Scholastic.</span></p>
 
 <p id="ref-37"><strong>37. 教育负责人呼吁学校加倍重视明确教学</strong> <span lang="en">Carroll, L. (2023). Education boss calls for doubling down on explicit teaching in schools. Sydney Morning Herald. <a href="https://www.smh.com.au/national/nsw/education-boss-calls-for-doubling-down-on-explicit-teaching-in-schools-20231022-p5ee39.html">https://www.smh.com.au/national/nsw/education-boss-calls-for-doubling-down-on-explicit-teaching-in-schools-20231022-p5ee39.html</a></span></p>
 
@@ -177,7 +177,7 @@ next_title: "索引"
 
 <p id="ref-75"><strong>75. 在幼儿园整合读写与科学教学：“动物学一号”成效研究结果</strong> <span lang="en">Gray, A. M., Sirinides, P. M., Fink, R. E., &amp; Bowden, A. B. (2021). Integrating literacy and science instruction in kindergarten: Results from the efficacy study of Zoology One. Journal of Research on Educational Effectiveness, 15(1), 1–27.</span></p>
 
-<p id="ref-76"><strong>76. 学习如何学习：每位教师都需要知道的事</strong> <span lang="en">Greenberg, J., Walsh, K., &amp; Pomerance, L. (2016, January). Learning about learning: What every teacher needs to know. National Council on Teacher Quality. <a href="https://www.nctq.org/publications/Learning-About-Learning:-What-Every-New-Teacher-Needs-to-Know">https://www.nctq.org/publications/Learning-About-Learning:-What-Every-New-Teacher-Needs-to-Know</a></span></p>
+<p id="ref-76"><strong>76. 了解学习：每位教师都需要知道的事</strong> <span lang="en">Greenberg, J., Walsh, K., &amp; Pomerance, L. (2016, January). Learning about learning: What every teacher needs to know. National Council on Teacher Quality. <a href="https://www.nctq.org/publications/Learning-About-Learning:-What-Every-New-Teacher-Needs-to-Know">https://www.nctq.org/publications/Learning-About-Learning:-What-Every-New-Teacher-Needs-to-Know</a></span></p>
 
 <p id="ref-77"><strong>77. 从幼儿园到高中的教师政治观点：具有全国代表性的调查结果</strong> <span lang="en">Greene, J., &amp; Paul, J. D. (2021). Political opinions of K–12 teachers: Results from a nationally representative survey. Heritage Foundation. <a href="https://www.heritage.org/education/report/political-opinions-k-12-teachers-results-nationally-representative-survey">https://www.heritage.org/education/report/political-opinions-k-12-teachers-results-nationally-representative-survey</a></span></p>
 
@@ -185,7 +185,7 @@ next_title: "索引"
 
 <p id="ref-78"><strong>78. 利用幼儿园入学抽签评估核心知识特许学校：构建一般知识是否应在教育和社会科学研究与政策中占据核心地位？</strong> <span lang="en">Grissmer, D., White, T., Buddin, R., Berends, M., Willingham, D., DeCoster, J., Duran, C., Hulleman, C., Murrah, W., &amp; Evans, T. (2023). A kindergarten lottery evaluation of core knowledge charter schools: Should building general knowledge have a central role in educational and social science research and policy? EdWorkingPaper 23-755. Annenberg Institute.</span></p>
 
-<p id="ref-79"><strong>79. 文化回应性教学与大脑</strong> <span lang="en">Hammond, Z. (2015). Culturally responsive teaching and the brain. Corwin.</span></p>
+<p id="ref-79"><strong>79. 文化回应式教学与大脑</strong> <span lang="en">Hammond, Z. (2015). Culturally responsive teaching and the brain. Corwin.</span></p>
 
 <p id="ref-80"><strong>80. 面对单词束手无策</strong> <span lang="en">Hanford, E. (2019). At a loss for words. APM Reports. <a href="https://www.apmreports.org/episode/2019/08/22/whats-wrong-how-schools-teach-reading">https://www.apmreports.org/episode/2019/08/22/whats-wrong-how-schools-teach-reading</a></span></p>
 
@@ -233,7 +233,7 @@ next_title: "索引"
 
 <p id="ref-101"><strong>101. 什么是学习科学？</strong> <span lang="en">Jha, T. (2024). What is the science of learning? Centre for Independent Studies. <a href="https://www.cis.org.au/publication/what-is-the-science-of-learning">https://www.cis.org.au/publication/what-is-the-science-of-learning</a></span></p>
 
-<p id="ref-102"><strong>102. 提取练习：适用于每间课堂的研究与资源</strong> <span lang="en">Jones, K. (2019). Retrieval practice: Research &amp; resources for every classroom. John Catt Educational.</span></p>
+<p id="ref-102"><strong>102. 提取练习：适用于每间教室的研究与资源</strong> <span lang="en">Jones, K. (2019). Retrieval practice: Research &amp; resources for every classroom. John Catt Educational.</span></p>
 
 <p id="ref-103"><strong>103. 提高青少年读写能力：有效的课堂教学与干预实践指南</strong> <span lang="en">Kamil, M. L., Borman, G. D., Dole, J., Kral, C. C., Salinger, T., &amp; Torgesen, J. (2008). Improving adolescent literacy: Effective classroom and intervention practices: A practice guide (NCEE #2008-4027). National Center for Education Evaluation and Regional Assistance, Institute of Education Sciences, U.S. Department of Education.</span></p>
 
