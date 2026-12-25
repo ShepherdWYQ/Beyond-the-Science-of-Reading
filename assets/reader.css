@@ -82,3 +82,6 @@ aside a[aria-current]{background:#e5ede6;font-weight:700;color:var(--teal);borde
 @media(max-width:920px){.spread{display:block;margin-top:15px}.column{max-width:740px;margin:auto}aside{margin:0 auto 32px;max-width:740px}aside details{position:static;border-bottom:1px solid var(--rule)}.folio:after{display:none}.hero{padding-inline:0;gap:3%}}
 @media(max-width:680px){.mast{align-items:flex-start;gap:15px;flex-direction:column;padding:16px 0}.mast nav{width:100%;justify-content:space-between;gap:8px;font-size:14px}.brand{font-size:19px}.brand img{width:27px;height:27px}.download{padding-left:13px}
 .hero{display:block;padding:35px 0 0}.hero h1{font-size:clamp(37px,11vw,55px)}.by{margin-bottom:22px;font-size:15px}.lede{font-size:16px}.bookplate{margin:42px auto 0;max-width:340px}.jacket{max-width:214px}.jacket b{font-size:36px}.shelf,.catalog,.single{margin:30px auto 48px}.actions{gap:20px;font-size:15px}.start{padding:12px 17px}.listing a{gap:10px}.listing small{min-width:30px}.listing span{font-size:17px}.prose{font-size:17px;line-height:1.94}.index,.references{font-size:15px}.prose th,.prose td{padding:4px 5px}.prose h2{font-size:23px}.prose pre{font-size:14px}.colophon{gap:10px 18px}.colophon span{width:100%}.turn{font-size:14px}}
+
+.edition{margin:20px 0 0;font-size:14px;color:var(--soft)}
+.edition a{text-decoration:underline;text-underline-offset:4px}

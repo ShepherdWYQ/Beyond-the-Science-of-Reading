@@ -15,4 +15,11 @@ hide_title: true
 
 [从引言开始](chapters/Introduction.html) · [全书目录](SUMMARY.html) · [中文 PDF](downloads/beyond-reading-science-zh-CN.pdf) · [版本与版权](chapters/Beyond-the-Science-of-Reading.html)
 
-欢迎通过[项目勘误入口](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues)反馈问题。请注明章节、原书页码和修改建议。
+## 关于本译本
+
+**简体中文校订版 · 修订号 1.1**　[在线阅读与下载最新版](https://beyond-reading-science.wangyongqing.com/)
+
+原著版权归 Natalie Wexler 及相关权利人所有。本译本由人工智能辅助翻译与校订，未经原出版社审定。项目旨在促进阅读科学与学习科学的教育交流，不代表原作者或出版社的官方立场。
+
+- **翻译勘误**　请在 [GitHub Issues](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues) 注明章节、原书页码和修改建议。
+- **版权反馈**　如您认为本项目涉及您的合法权益，请通过[项目反馈入口](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues)联系维护者，注明相关页面。我们会及时核实，并视情况修订或下架。公开留言请勿附上身份证件、授权文件等敏感资料。
