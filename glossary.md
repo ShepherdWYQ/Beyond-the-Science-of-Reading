@@ -39,7 +39,7 @@ hide_title: true
 | **Domain Knowledge** | **学科知识** | 特定专业领域的专门知识 |
 | **Knowledge Building** | **知识构建** | 系统性地积累和组织知识的过程 |
 | **Knowledge Network** | **知识网络** | 相互关联的知识结构 |
-| **Phonics** | **自然拼读法** | 基于字母与音素对应关系的阅读教学法 |
+| **Phonics** | **自然拼读（自然拼读法）** | 基于字母与音素对应关系的阅读教学法 |
 | **Whole Language** | **全语言教学法** | 强调整体语言环境的教学方法 |
 | **Decoding** | **解码** | 将文字符号转换为语音的技能 |
 | **Comprehension** | **理解** | 对文本内容的理解和把握 |
@@ -58,8 +58,10 @@ hide_title: true
 | **Cognitive Science** | **认知科学** | 研究心智和认知过程的学科 |
 | **Cognitive Load** | **认知负荷** | 工作记忆承受的信息处理压力 |
 | **Working Memory** | **工作记忆** | 临时存储和处理信息的记忆系统 |
-| **Long-term Memory** | **长期记忆** | 永久存储信息的记忆系统 |
+| **Long-term Memory** | **长时记忆** | 长时间保留知识与经验的记忆系统，也称长期记忆 |
 | **Metacognition** | **元认知** | 对自己认知过程的认知 |
+| **Retrieval Practice** | **提取练习** | 不看资料，主动从记忆中回想所学内容 |
+| **Explicit Instruction** | **明确教学** | 教师清楚示范步骤、检查理解，再逐步放手 |
 | **Schema** | **图式** | 组织知识和经验的认知结构 |
 | **Prior Knowledge** | **先前知识** | 学习新内容前已具备的知识 |
 | **Vocabulary** | **词汇** | 语言中的词汇量和词汇知识 |
@@ -123,15 +125,15 @@ hide_title: true
 
 <div style="background: #fff3cd; padding: 20px; border-radius: 8px; border-left: 4px solid #ffc107; margin: 20px 0;">
   <h3 style="margin-top: 0; color: #856404;">💡 如何贡献术语</h3>
-  
+
   <p><strong>发现新术语或需要修改现有术语？</strong></p>
-  
+
   <ol>
     <li>在 <a href="https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues" target="_blank">GitHub Issues</a> 中提出建议</li>
     <li>或直接提交 Pull Request 更新本文件</li>
     <li>请在提交时说明术语的使用场景和翻译理由</li>
   </ol>
-  
+
   <p><strong>术语添加格式：</strong></p>
   <code>| **English Term** | **中文术语** | 详细说明或使用场景 |</code>
 </div>
@@ -149,8 +151,8 @@ hide_title: true
 
 <div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px; margin-top: 30px;">
   <p style="margin: 0; color: #666;">
-    <strong>最后更新</strong>: {{ site.time | date: "%Y年%m月%d日" }} | 
-    <strong>总术语数</strong>: 45个 | 
+    <strong>最后更新</strong>: {{ site.time | date: "%Y年%m月%d日" }} |
+    <strong>总术语数</strong>: 45个 |
     <a href="{{ '/CONTRIBUTING.html' | relative_url }}">参与贡献</a>
   </p>
 </div>

@@ -1,26 +1,15 @@
 # Jekyll Configuration for GitHub Pages
 
-title: Beyond the Science of Reading
-description: Beyond the Science of Reading - Connecting Literacy Instruction to the Science of Learning 中文翻译项目
-author: Beyond the Science of Reading
-
-# GitHub Pages settings
-github: [metadata]
-
-# Plugins (确保这些 gem 在 Gemfile 中)
+title: 超越阅读科学
+description: 娜塔莉·韦克斯勒《超越阅读科学：让读写教学与学习科学相结合》简体中文版，含九章正文、索引、学习指南与 PDF。
+author: Natalie Wexler
+lang: zh-CN
+url: https://beyond-reading-science.wangyongqing.com
+baseurl: ""
 plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll-seo-tag
-
-# Site settings
-# GitHub Pages 默认配置
-url: https://ShepherdWYQ.github.io
-baseurl: /Beyond-the-Science-of-Reading
-
-# 备用配置 - 自定义域名
-# url: https://beyond-reading-science.wangyongqing.com
-# baseurl: ""
 
 # Build settings
 markdown: kramdown
@@ -30,6 +19,10 @@ highlighter: rouge
 
 # Exclude from processing
 exclude:
+  - scripts/
+  - chapters/README.md
+  - CLEANUP_SUMMARY.md
+  - _config.yml.bak
   - Gemfile
   - Gemfile.lock
   - node_modules

@@ -6,6 +6,10 @@
 
 **网站地址**: https://beyond-reading-science.wangyongqing.com
 
+[全书目录](https://beyond-reading-science.wangyongqing.com/SUMMARY.html) · [下载简体中文 PDF](https://beyond-reading-science.wangyongqing.com/downloads/beyond-reading-science-zh-CN.pdf)
+
+本译稿含 9 章、译名与原始题录并列的参考文献、索引和学习指南。人工智能辅助翻译，未获出版社审定。原书版权归原作者所有。
+
 ## 📚 关于本书
 
 - **作者**: Natalie Wexler
@@ -27,10 +31,9 @@ bundle install
 bundle exec jekyll serve
 ```
 
-### 部署网站
-```bash
-./scripts/deploy.sh
-```
+### 检查读本
+
+使用 Python 3.9 以上版本运行 `python3 scripts/check_reader.py` 检查章节、占位内容和内部路径。发布使用仓库的 GitHub Pages 工作流。
 
 ## 📁 项目结构
 

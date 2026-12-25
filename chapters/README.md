@@ -1,36 +1,24 @@
 # 章节目录
 
-本目录存放所有翻译后的章节文件。
+按英文原书顺序编排。章节源文件沿用原有命名规则，站点链接使用各文件的 permalink。页标 p 加数字指原书印刷页。
 
-## 文件命名规范
-
-* **前言部分**：使用描述性名称（如 `Praise.md`, `Dedication.md`, `Acknowledgments.md`, `Introduction.md`）
-* **核心章节**：`Chapter X_ Title.md`
-* **其他内容**：使用描述性名称（如 `References.md`, `Index.md`）
-
-## 章节列表
-
-### 前言部分
-
-1. Praise.md - 赞誉
-2. Dedication.md - 献词
-3. Acknowledgments.md - 致谢
-4. Introduction.md - 引言
-
-### 核心章节
-
-1. Chapter 1_ How Embracing All of the Science of Reading Can Get Us Past the Old Debates.md - 第1章：拥抱完整的阅读科学如何让我们超越旧有辩论
-2. Chapter 2_ Why the Reading Crisis Is Actually a Learning Crisis.md - 第2章：为什么阅读危机实际上是学习危机
-3. （更多章节待补充...）
-
-### 其他内容
-
-* References.md - 参考文献
-* Index.md - 索引
-
-## 注意事项
-
-* 所有文件使用 UTF-8 编码
-* 保持 Markdown 格式规范
-* 图片引用路径指向 `images/` 目录
-* 参考 `translation-guide.md` 了解翻译规范
+- [各界赞誉](<Praise.md>)
+- [超越阅读科学](<Beyond the Science of Reading.md>)
+- [献词](<Dedication.md>)
+- [致谢](<Acknowledgments.md>)
+- [引言](<Introduction.md>)
+- [全面理解阅读科学，如何走出旧争论](<Chapter 1_ How Embracing All of the Science of Reading Can Get Us Past the Old Debates.md>)
+- [为什么阅读危机其实是学习危机](<Chapter 2_ Why the Reading Crisis Is Actually a Learning Crisis.md>)
+- [教师培养的问题与希望](<Chapter 3_ The Problem and Promise of Teacher Prep.md>)
+- [把认知科学与读写教学联系起来](<Chapter 4_ Connecting Cognitive Science and Literacy Instruction.md>)
+- [写作教学如何借助认知科学的力量](<Chapter 5_ How Writing Instruction Can Harness the Power of Cognitive Science.md>)
+- [认知科学与公平](<Chapter 6_ Cognitive Science and Equity.md>)
+- [超越课程之争](<Chapter 7_ Beyond the Curriculum Wars.md>)
+- [学习科学在课堂上是什么样的](<Chapter 8_ What the Science of Learning Looks Like in the Classroom.md>)
+- [大规模推广以科学为指导的教学](<Chapter 9_ Bringing Science-Informed Teaching to Scale.md>)
+- [参考文献](<References.md>)
+- [索引](<Index.md>)
+- [关于作者](<About the Author.md>)
+- [ASCD 读写教育资源](<Related ASCD Resources.md>)
+- [学习与讨论指南](<Study Guide.md>)
+- [出版者附页与封底](<End Matter.md>)

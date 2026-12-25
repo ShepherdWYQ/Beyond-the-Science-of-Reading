@@ -1,98 +1,18 @@
 ---
 layout: default
-title: 翻译进度
-permalink: /progress.html
+title: "译本说明"
+permalink: "/progress.html"
 hide_title: true
 ---
 
-# 翻译进度追踪
+# 译本说明
 
-本文档用于追踪各章节的翻译进度。
+原著为娜塔莉·韦克斯勒（Natalie Wexler）的 *Beyond the Science of Reading: Connecting Literacy Instruction to the Science of Learning*，ASCD 于 2025 年出版。本页为简体中文译稿，使用人工智能辅助翻译，未经出版社审定。
 
-## 📊 进度说明
+本版收录引言、九章正文、致谢与献词、文前赞誉、参考文献、索引、作者介绍及书末学习指南。参考文献的中文题名供查阅，引用请以原著题录为准。部分英文示例保留原有形式，便于理解拼写、语法和教学过程。
 
-| 状态 | 图标 | 说明 |
-|------|------|------|
-| 已完成翻译 | ✅ | 翻译工作已完成，等待审核 |
-| 翻译中 | 🔄 | 正在进行翻译工作 |
-| 待翻译 | ⏳ | 尚未开始翻译 |
-| 待审核 | 📝 | 翻译完成，等待审核 |
-| 已审核完成 | ✨ | 审核通过，翻译质量确认 |
+正文边注、索引和目录对照英文版印刷页码。跨页段落按语义连贯排列，所以定位点有时在该页最接近的完整段落。下载版使用独立的连续页码。
 
----
+[从引言开始](chapters/Introduction.html) · [全书目录](SUMMARY.html) · [中文 PDF](downloads/beyond-reading-science-zh-CN.pdf) · [版本与版权](chapters/Beyond-the-Science-of-Reading.html)
 
-## 📖 前言部分
-
-| 内容 | 文件名 | 状态 | 译者 | 备注 |
-|------|--------|:----:|------|------|
-| 赞誉 | `Praise.md` | ⏳ | - | 待分配译者 |
-| 献词 | `Dedication.md` | ⏳ | - | 待分配译者 |
-| 致谢 | `Acknowledgments.md` | ⏳ | - | 待分配译者 |
-| 引言 | `Introduction.md` | ⏳ | - | 待分配译者 |
-
-## 📚 核心章节
-
-| 章节 | 文件名 | 状态 | 译者 | 备注 |
-|------|--------|:----:|------|------|
-| 第1章：拥抱完整的阅读科学如何让我们超越旧有辩论 | `Chapter 1_.md` | ⏳ | - | 重点章节 |
-| 第2章：为什么阅读危机实际上是学习危机 | `Chapter 2_.md` | ⏳ | - | 重点章节 |
-| 更多章节... | 待补充 | - | - | 根据原书目录更新 |
-
-## 📋 其他内容
-
-| 内容 | 文件名 | 状态 | 译者 | 备注 |
-|------|--------|:----:|------|------|
-| 术语表 | `glossary.md` | ⏳ | - | 需持续更新 |
-| 参考文献 | `References.md` | ⏳ | - | 待分配译者 |
-| 索引 | `Index.md` | ⏳ | - | 待分配译者 |
-
----
-
-## 📈 统计信息
-
-<div class="stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 20px 0;">
-  <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid #28a745;">
-    <h3 style="margin: 0; color: #28a745;">已完成</h3>
-    <p style="font-size: 2em; margin: 10px 0; font-weight: bold;">0</p>
-  </div>
-  <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid #007bff;">
-    <h3 style="margin: 0; color: #007bff;">翻译中</h3>
-    <p style="font-size: 2em; margin: 10px 0; font-weight: bold;">0</p>
-  </div>
-  <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid #ffc107;">
-    <h3 style="margin: 0; color: #ffc107;">待翻译</h3>
-    <p style="font-size: 2em; margin: 10px 0; font-weight: bold;">10+</p>
-  </div>
-  <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid #6f42c1;">
-    <h3 style="margin: 0; color: #6f42c1;">总进度</h3>
-    <p style="font-size: 2em; margin: 10px 0; font-weight: bold;">0%</p>
-  </div>
-</div>
-
----
-
-## 📝 更新日志
-
-| 日期 | 更新内容 | 更新者 |
-|------|----------|--------|
-| 2026-01-29 | 优化页面布局和表格样式 | 系统 |
-| 2026-01-24 | 更新为 Beyond the Science of Reading 项目翻译进度追踪文档 | 系统 |
-
----
-
-## 🤝 参与翻译
-
-想要参与翻译工作？请查看我们的 [贡献指南]({{ '/CONTRIBUTING.html' | relative_url }}) 了解详细信息。
-
-### 如何认领翻译任务
-
-1. 在 [GitHub Issues](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues) 中查看可用任务
-2. 评论表示想要认领某个章节
-3. 等待维护者确认分配
-4. 开始翻译工作
-
-### 翻译质量要求
-
-- 参考 [翻译规范指南]({{ '/translation-guide.html' | relative_url }})
-- 使用 [术语对照表]({{ '/glossary.html' | relative_url }}) 保持术语一致
-- 提交前进行自我校对
+欢迎通过[项目勘误入口](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues)反馈问题。请注明章节、原书页码和修改建议。

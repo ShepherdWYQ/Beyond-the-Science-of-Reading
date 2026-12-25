@@ -1,93 +1,49 @@
 ---
 layout: default
-title: Beyond the Science of Reading
-permalink: /chapters/Beyond-the-Science-of-Reading.html
+title: "超越阅读科学"
+section: "版本与版权"
+nav: "书名与版权页"
+order: 2
+number: "版"
+original: "让读写教学与学习科学相结合"
+mode: "essay"
+permalink: "/chapters/Beyond-the-Science-of-Reading.html"
 hide_title: true
+before: "/chapters/Praise.html"
+after: "/chapters/Dedication.html"
+back_title: "各界赞誉"
+next_title: "献词"
 ---
 
-# Beyond the Science of Reading: Connecting Literacy Instruction to the Science of Learning
+**娜塔莉·韦克斯勒（Natalie Wexler）著**
 
-## 简介
+*Beyond the Science of Reading: Connecting Literacy Instruction to the Science of Learning*
 
-欢迎阅读《Beyond the Science of Reading: Connecting Literacy Instruction to the Science of Learning》中文翻译版。本书由 Natalie Wexler 撰写，探讨了如何将阅读教学与学习科学相结合，超越传统的"阅读战争"辩论。
+ASCD · 美国弗吉尼亚州阿灵顿 · 2025 年 1 月
 
-## 关于本书
+## 原书出版信息
 
-《Beyond the Science of Reading: Connecting Literacy Instruction to the Science of Learning》是一本及时且具有挑战性的教育著作。作者 Natalie Wexler 认为，结束"阅读战争"的最佳方式是认识到学习阅读与一般学习密不可分。
+2800 Shirlington Road, Suite 1001, Arlington, VA 22206 USA。电话 800-933-2723 或 703-578-9600。网址 [www.ascd.org](https://www.ascd.org/)，电子邮箱 member@ascd.org。[作者指南](https://www.ascd.org/write)。
 
-**主要观点：**
+首席执行主任 Richard Culatta，首席内容官 Anthony Rebora，图书策划与编辑总监 Genny Ostertag，高级策划编辑 Bill Varner，图书编辑主任 Mary Beth Nielsen，高级编辑 Jamie Greene，平面设计 Lisa Hill，排版 Cynthia Stock，制作经理 Kelly Marshall，创意项目经理 Kathryn Oliver，电子出版专员 Shajuan Martin。
 
-* 阅读教学必须与更广泛的学习科学原则相联系
-* 仅靠自然拼读法不足以培养熟练的读者
-* 强调知识构建、写作教学的重要性
-* 采用认知科学指导的读写教学方法
+© 2025 Natalie Wexler。原作者保留所有权利。
 
-**作者简介：**
+原书版权声明指出，未经出版社事先书面许可，不得以印刷或电子形式复制本书，包括在安全的内部网展示，或存入可供复制、展示的检索系统及其他电子存储设备。请购买获授权的电子版或印刷版，不参与或鼓励盗版，以维护作者和出版者的权利。希望以印刷或电子形式复制、再版本书节选的读者，可联系版权结算中心（CCC）并支付少量费用。地址为 222 Rosewood Dr., Danvers, MA 01923, USA，电话 978-750-8400，传真 978-646-8600，网址 [www.copyright.com](https://www.copyright.com/)。有关站点许可及其他再利用问题，请访问 [ASCD 授权页面](https://www.ascd.org/permissions) 或联系 permissions@ascd.org。获准向机构提供 ASCD 电子书许可的供应商名单见 [www.ascd.org/epubs](https://www.ascd.org/epubs)。有关翻译的咨询请发至 translations@ascd.org。
 
-Natalie Wexler 是一位教育作家，著有《The Knowledge Gap: The Hidden Cause of America's Broken Education System—and How to Fix It》。她也是《The Writing Revolution 2.0: A Guide to Advancing Thinking Through Writing in All Subjects and Grades》的合著者，并主持"The Knowledge Matters Podcast"的"Reading Comprehension Revisited"系列节目。
+ASCD® 是督导与课程发展协会的注册商标。书中其他商标均为各自所有者的财产，权利归其所有，仅为编辑及说明之用。不得据此推断任何商标所有者赞助或认可本书。
 
-**书籍信息：**
+书中所有网络链接在原书出版时均正确，此后可能失效或变更。如有发现，请以“Link Update”为主题发送邮件至 books@ascd.org，注明书名、网址和链接所在的页码。
 
-* 出版社：ASCD
-* 出版日期：2025年1月21日
-* 页数：235页
-* ISBN：978-1-4166-3356-3
+- 平装本 ISBN 978-1-4166-3356-3，ASCD 产品编号 125006。PDF 电子书 ISBN 978-1-4166-3357-0。其他版本见 *Books in Print*。
+- 批量购买可享折扣。详情可邮件联系 programteam@ascd.org，或拨打 800-933-2723 转 5773 或 703-575-5773。教师用书请参阅 [www.ascd.org/deskcopy](https://www.ascd.org/deskcopy)。
 
-## 目录
+## 美国国会图书馆在版编目资料
 
-### 前言部分
+韦克斯勒，娜塔莉，著。《超越阅读科学：让读写教学与学习科学相结合》。弗吉尼亚州阿灵顿，ASCD，2025 年。附参考文献和索引。
 
-* [赞誉（Praise）](Praise.md)
-* [献词（Dedication）](Dedication.md)
-* [致谢（Acknowledgments）](Acknowledgments.md)
-* [引言（Introduction）](Introduction.md)
+- 主题包括美国语文教学、美国英语作文教学、美国学习心理学、美国儿童认知和美国教育中的语言经验教学法。
+- 国会图书馆分类号为 LB1576 .W48475 2025（印刷本）、LB1576（电子书），杜威分类号为 372.6—dc23/eng/20241018。
+- [印刷本编目记录 2024048043](https://lccn.loc.gov/2024048043) · [电子书编目记录 2024048044](https://lccn.loc.gov/2024048044)
 
-### 核心章节
-
-1. [第1章：拥抱完整的阅读科学如何让我们超越旧有辩论](Chapter-1.html)
-2. [第2章：为什么阅读危机实际上是学习危机](Chapter-2.html)
-3. （更多章节待补充...）
-
-### 其他内容
-
-* [术语表](../glossary.html)
-* [参考文献](References.html)
-* [索引](Index.html)
-
-## 如何使用本书
-
-本书适合以下读者：
-
-* 教育工作者和教师
-* 教育政策制定者
-* 教育研究人员
-* 对阅读教学和学习科学感兴趣的教育工作者
-* 课程设计和教学策略开发者
-
-## 核心主题
-
-本书涵盖以下核心主题：
-
-* **课程设计与教学规划**（Curriculum Design & Lesson Planning）
-* **教学策略**（Teaching Strategies）
-* 阅读科学与学习科学的连接
-* 知识构建在阅读教学中的作用
-* 写作教学的重要性
-* 认知科学在读写教学中的应用
-
-## 贡献
-
-如果您发现翻译错误或有改进建议，欢迎提交 Issue 或 Pull Request。
-
-## 许可证
-
-本翻译项目遵循原书的许可证条款。翻译内容仅供学习交流使用。
-
-## 相关资源
-
-* [ASCD 官方页面](https://ascd.org/books/beyond-the-science-of-reading) - 原书官方信息
-* [作者 Natalie Wexler 的个人网站](https://nataliewexler.com/)
-
----
-
-**注意**：本项目为学习交流目的的翻译项目，如有版权问题请联系处理。
+本简体中文译稿沿用原书内容顺序，索引和页边数字指原书印刷页码。中文 PDF 有独立的连续页码。
