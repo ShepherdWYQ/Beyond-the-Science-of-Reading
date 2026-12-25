@@ -7,7 +7,7 @@ home: true
 
 <section class="hero">
   <div>
-    <div class="eyebrow">教育学　 /　 简体中文校订版 · 修订号 1.1</div>
+    <div class="eyebrow">简体中文校订版 1.1 · 个人译稿，仅供学习参考</div>
     <h1>超越阅读科学</h1>
     <p class="sub">让读写教学与学习科学相结合</p>
     <p class="by">娜塔莉·韦克斯勒　<span lang="en">Natalie Wexler</span></p>

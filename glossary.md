@@ -1,29 +1,17 @@
 ---
 layout: default
-title: 术语对照表
+title: 术语表
 permalink: /glossary.html
 hide_title: true
 ---
 
-# 📚 术语对照表
+# 术语表
 
-本文档用于统一教育术语的翻译，确保整个翻译项目的一致性。
+本表收录 47 个中英文术语。可用浏览器的“在页面中查找”搜索英文原词或中文译名。表中列出常用译法，具体含义请结合所在段落理解。
 
-## 📋 使用说明
+[核心术语（17）](#core) · [教育术语（16）](#education) · [研究方法术语（6）](#research) · [通用术语（8）](#general)
 
-<div style="background: #f8f9fa; padding: 20px; border-radius: 8px; border-left: 4px solid #0366d6; margin: 20px 0;">
-  <h3 style="margin-top: 0; color: #0366d6;">📖 翻译指南</h3>
-  <ul style="margin-bottom: 0;">
-    <li>翻译时请优先使用本表中的术语翻译</li>
-    <li>如果遇到新术语，请先在此表中添加后再使用</li>
-    <li>保持术语翻译的一致性</li>
-    <li>重要术语首次出现时可在括号中标注英文原文</li>
-  </ul>
-</div>
-
----
-
-## 🎯 核心术语
+<h2 id="core">核心术语</h2>
 
 | 英文术语 | 中文翻译 | 说明/注释 |
 |----------|----------|-----------|
@@ -45,9 +33,7 @@ hide_title: true
 | **Comprehension** | **理解** | 对文本内容的理解和把握 |
 | **Fluency** | **流畅性** | 准确、快速、有表情地阅读 |
 
----
-
-## 🎓 教育术语
+<h2 id="education">教育术语</h2>
 
 | 英文术语 | 中文翻译 | 说明/注释 |
 |----------|----------|-----------|
@@ -68,9 +54,7 @@ hide_title: true
 | **Reading Comprehension** | **阅读理解** | 理解和解释文本内容的能力 |
 | **Writing Instruction** | **写作教学** | 写作技能和策略的教学 |
 
----
-
-## 🔬 研究方法术语
+<h2 id="research">研究方法术语</h2>
 
 | 英文术语 | 中文翻译 | 说明/注释 |
 |----------|----------|-----------|
@@ -81,9 +65,7 @@ hide_title: true
 | **Longitudinal Study** | **纵向研究** | 长期跟踪观察的研究方法 |
 | **Meta-analysis** | **元分析** | 综合分析多项研究结果的方法 |
 
----
-
-## 📖 通用术语
+<h2 id="general">通用术语</h2>
 
 | 英文术语 | 中文翻译 | 说明/注释 |
 |----------|----------|-----------|
@@ -96,63 +78,8 @@ hide_title: true
 | **Policy** | **政策** | 指导行动的原则和规定 |
 | **Practice** | **实践** | 实际的操作和应用 |
 
----
+## 修订记录
 
-## 📊 术语统计
-
-<div class="stats-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0;">
-  <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; text-align: center; border-left: 4px solid #28a745;">
-    <h4 style="margin: 0; color: #28a745;">核心术语</h4>
-    <p style="font-size: 1.5em; margin: 5px 0; font-weight: bold;">17</p>
-  </div>
-  <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; text-align: center; border-left: 4px solid #007bff;">
-    <h4 style="margin: 0; color: #007bff;">教育术语</h4>
-    <p style="font-size: 1.5em; margin: 5px 0; font-weight: bold;">14</p>
-  </div>
-  <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; text-align: center; border-left: 4px solid #ffc107;">
-    <h4 style="margin: 0; color: #ffc107;">研究术语</h4>
-    <p style="font-size: 1.5em; margin: 5px 0; font-weight: bold;">6</p>
-  </div>
-  <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; text-align: center; border-left: 4px solid #6f42c1;">
-    <h4 style="margin: 0; color: #6f42c1;">通用术语</h4>
-    <p style="font-size: 1.5em; margin: 5px 0; font-weight: bold;">8</p>
-  </div>
-</div>
-
----
-
-## 🤝 贡献指南
-
-<div style="background: #fff3cd; padding: 20px; border-radius: 8px; border-left: 4px solid #ffc107; margin: 20px 0;">
-  <h3 style="margin-top: 0; color: #856404;">💡 如何贡献术语</h3>
-
-  <p><strong>发现新术语或需要修改现有术语？</strong></p>
-
-  <ol>
-    <li>在 <a href="https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues" target="_blank">GitHub Issues</a> 中提出建议</li>
-    <li>或直接提交 Pull Request 更新本文件</li>
-    <li>请在提交时说明术语的使用场景和翻译理由</li>
-  </ol>
-
-  <p><strong>术语添加格式：</strong></p>
-  <code>| **English Term** | **中文术语** | 详细说明或使用场景 |</code>
-</div>
-
----
-
-## 📅 更新记录
-
-| 日期 | 更新内容 | 更新者 |
-|------|----------|--------|
-| 2026-01-29 | 优化页面布局，改为表格形式，添加统计信息 | 系统 |
-| 2026-01-24 | 创建术语对照表，添加基础术语 | 系统 |
-
----
-
-<div style="text-align: center; padding: 20px; background: #f8f9fa; border-radius: 8px; margin-top: 30px;">
-  <p style="margin: 0; color: #666;">
-    <strong>最后更新</strong>: {{ site.time | date: "%Y年%m月%d日" }} |
-    <strong>总术语数</strong>: 45个 |
-    <a href="{{ '/CONTRIBUTING.html' | relative_url }}">参与贡献</a>
-  </p>
-</div>
+- 2026 年 12 月 25 日　核对四类条目数，修正教育术语和总数，增加分类跳转。
+- 2026 年 1 月 29 日　改用表格展示术语。
+- 2026 年 1 月 24 日　建立术语表。

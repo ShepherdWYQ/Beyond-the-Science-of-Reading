@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>{{ page.title | escape }}{% unless page.home %} · 超越阅读科学{% endunless %}</title>
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  {% include reader-meta.html %}
   <link rel="stylesheet" href="{{ '/assets/reader.css' | relative_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/book.svg' | relative_url }}">
 </head>
@@ -47,10 +46,12 @@
     <article class="prose single">{% unless page.hide_title %}<h1>{{ page.title | escape }}</h1>{% endunless %}{{ content }}</article>
   {% endif %}
   </main>
-  <footer class="colophon"><span>© 2025 Natalie Wexler · ASCD</span>
-    <a href="{{ '/chapters/Beyond-the-Science-of-Reading.html' | relative_url }}">版权声明与反馈</a>
+  <footer class="colophon"><span>个人译稿，仅供学习参考 · 原著 Natalie Wexler，ASCD，2025</span>
+    <a href="{{ '/chapters/Beyond-the-Science-of-Reading.html' | relative_url }}">版本与版权</a>
     <a href="{{ '/progress.html' | relative_url }}">译本说明</a>
-    <a href="{{ '/CONTRIBUTING.html' | relative_url }}">勘误与贡献</a>
+    <a href="{{ site.errata_url | escape }}">提交勘误</a>
+    <a href="{{ '/chapters/Beyond-the-Science-of-Reading.html' | relative_url }}#rights">侵权联系与下架</a>
+    <a href="{{ '/progress.html' | relative_url }}#privacy">隐私政策</a>
   </footer>
 </body>
 </html>

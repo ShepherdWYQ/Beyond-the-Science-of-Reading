@@ -12,7 +12,7 @@ from weasyprint import HTML
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "downloads" / "beyond-reading-science-zh-CN.pdf"
-SITE = "https://beyond-reading-science.wangyongqing.com/"
+SITE = "https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/"
 CSS = """
 @page {
  size:166mm 236mm; margin:20mm 20mm 19mm;
@@ -20,7 +20,7 @@ CSS = """
  @top-left {content:"超越阅读科学"}
  @top-right {content:string(chapter)}
  @bottom-left {content:"NATALIE WEXLER";letter-spacing:1pt;font-size:7pt}
- @bottom-center {content:"beyond-reading-science.wangyongqing.com";font-size:7.5pt}
+ @bottom-center {content:"shepherdwyq.github.io/Beyond-the-Science-of-Reading";font-size:7.5pt}
  @bottom-right {content:counter(page)}
 }
 @page:first {
