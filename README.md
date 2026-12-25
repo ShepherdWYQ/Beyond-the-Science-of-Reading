@@ -35,6 +35,21 @@ bundle exec jekyll serve
 
 使用 Python 3.9 以上版本运行 `python3 scripts/check_reader.py` 检查章节、占位内容和内部路径。发布使用仓库的 GitHub Pages 工作流。
 
+### 构建与验收简体中文 PDF
+
+使用 Python 3.12，并安装 WeasyPrint 所需的系统库（包括 Pango）和 **Noto Sans CJK SC** 字体。在仓库根目录运行以下命令。构建会用 `chapters/` 中的中文稿**覆盖** `downloads/beyond-reading-science-zh-CN.pdf`，如需保留旧版，请先备份。
+
+```bash
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install "WeasyPrint==70.0" "Markdown==3.11.5" PyYAML
+python scripts/check_reader.py && python scripts/build_pdf.py
+```
+
+源文件检查会核对九章、目录链接、必需页面和本地路径，并筛查空正文、字数异常与占位文字。零错误只表示通过这些检查，外链、页内锚点和生成的 PDF 仍需另验。
+
+打开生成的 PDF，确认中文可选取、无缺字，字体属性中显示已嵌入 Noto Sans CJK SC。抽查表格和分页，再分别点击目录和索引。目录应跳到对应章节，右侧数字对应译本页码。索引应跳到正文页边标注的原书页码。
+
 ## 📁 项目结构
 
 ```
