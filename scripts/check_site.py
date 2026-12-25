@@ -14,7 +14,7 @@ from xml.etree import ElementTree
 BASE = "/Beyond-the-Science-of-Reading"
 ROOT = "https://shepherdwyq.github.io" + BASE
 PDF = "/downloads/beyond-reading-science-zh-CN.pdf"
-DIGEST = "10e6c91a7677c49129b4179162842ecb1c0ed4c9c616a4bbe9222165c8aa7cdd"
+DIGEST = "f1aaf96f951f1f2d919f3460c38782f91b4724fa63400466615b6bd276ed147b"
 BOOK = ("About-the-Author Acknowledgments Beyond-the-Science-of-Reading Dedication "
         "End-Matter Index Introduction Praise References Resources Study-Guide").split()
 PAGES = {"/", "/SUMMARY.html", "/glossary.html", "/progress.html"}

@@ -6,7 +6,7 @@
 
 **网站地址**: https://shepherdwyq.github.io/Beyond-the-Science-of-Reading
 
-[全书目录](https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/SUMMARY.html) · [下载简体中文 PDF](https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/downloads/beyond-reading-science-zh-CN.pdf)
+[全书目录](https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/SUMMARY.html) · [下载简体中文校订版 PDF（1.1）](https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/downloads/beyond-reading-science-zh-CN.pdf)
 
 本译稿含 9 章、译名与原始题录并列的参考文献、索引和学习指南。人工智能辅助翻译，未获出版社审定。原书版权归原作者所有。
 

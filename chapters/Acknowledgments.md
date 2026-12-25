@@ -23,7 +23,7 @@ next_title: "引言"
 
 我也要感谢埃里克·卡伦泽（Eric Kalenze）。几年前，我为《美国学者》撰文，采访了他担任高中英语教师的经历。为了给本书寻找素材，我又翻出了那次访谈的笔记。当时为写那篇文章，我还采访了 Stacy Edmonson 和 Arrinna Poessnecker。这次写书，我再次采访了她们，了解她们后来的经历。感谢她们乐于与我分享。
 
-Deans for Impact的 Valerie Sakamura 和 Jim Heal 慷慨地与我分享了他们的专业见解。马里兰州弗雷德里克县公立学校系统的 Margaret Lee 也热心地给我介绍了学区如何与Deans for Impact携手，同当地的一个教师培养项目建立合作关系。
+Deans for Impact 的 Valerie Sakamura 和 Jim Heal 慷慨地与我分享了他们的专业见解。马里兰州弗雷德里克县公立学校系统的 Margaret Lee 也热心地给我介绍了学区如何与 Deans for Impact 携手，同当地的一个教师培养项目建立合作关系。
 
 我在智利圣地亚哥的一次会议上认识了凯特·琼斯（Kate Jones）。她慷慨地送了我一本自己的著作《提取练习：适用于每间教室的研究与资源》。我从她众多精彩的点子中借用了几个，写成了第 4 章的开头。
 

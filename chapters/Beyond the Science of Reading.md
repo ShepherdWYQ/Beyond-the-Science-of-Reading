@@ -21,6 +21,15 @@ next_title: "献词"
 
 ASCD · 美国弗吉尼亚州阿灵顿 · 2025 年 1 月
 
+<h2 id="rights">关于本译本与版权</h2>
+
+**简体中文校订版 · 修订号 1.1**　[在线阅读与下载最新版](https://shepherdwyq.github.io/Beyond-the-Science-of-Reading/)
+
+原著版权归 Natalie Wexler 及相关权利人所有。本译本为个人译稿，仅供学习参考，由人工智能辅助翻译与校订，未经原出版社审定。项目旨在促进阅读科学与学习科学的教育交流，不代表原作者或出版社的官方立场。
+
+- **翻译勘误**　请在 [GitHub Issues](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues) 注明章节、原书页码和修改建议。
+- **版权反馈**　如您认为本项目涉及您的合法权益，请通过[项目反馈入口](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues)联系维护者，注明相关页面。我们会及时核实，并视情况修订或下架。公开留言请勿附上身份证件、授权文件等敏感资料。
+
 ## 原书出版信息
 
 2800 Shirlington Road, Suite 1001, Arlington, VA 22206 USA。电话 800-933-2723 或 703-578-9600。网址 [www.ascd.org](https://www.ascd.org/)，电子邮箱 member@ascd.org。[作者指南](https://www.ascd.org/write)。
@@ -36,7 +45,7 @@ ASCD® 是督导与课程发展协会的注册商标。书中其他商标均为�
 书中所有网络链接在原书出版时均正确，此后可能失效或变更。如有发现，请以“Link Update”为主题发送邮件至 books@ascd.org，注明书名、网址和链接所在的页码。
 
 - 平装本 ISBN 978-1-4166-3356-3，ASCD 产品编号 125006。PDF 电子书 ISBN 978-1-4166-3357-0。其他版本见 *Books in Print*。
-- 批量购买可享折扣。详情可邮件联系 programteam@ascd.org，或拨打 800-933-2723 转 5773 或 703-575-5773。教师用书请参阅 [www.ascd.org/deskcopy](https://www.ascd.org/deskcopy)。
+- 批量购买可享折扣。详情可邮件联系 programteam@ascd.org，或拨打 800-933-2723 转 5773 或 703-575-5773。教师样书请参阅 [www.ascd.org/deskcopy](https://www.ascd.org/deskcopy)。
 
 ## 美国国会图书馆在版编目资料
 
@@ -46,14 +55,6 @@ ASCD® 是督导与课程发展协会的注册商标。书中其他商标均为�
 - 国会图书馆分类号为 LB1576 .W48475 2025（印刷本）、LB1576（电子书），杜威分类号为 372.6—dc23/eng/20241018。
 - [印刷本编目记录 2024048043](https://lccn.loc.gov/2024048043) · [电子书编目记录 2024048044](https://lccn.loc.gov/2024048044)
 
-<h2 id="rights">个人译稿与版权声明</h2>
+原书印次标记：31 30 29 28 27 26 25　1 2 3 4 5 6 7 8 9 10 11 12。
 
-这是个人借助人工智能翻译的简体中文参考稿，仅供学习交流，未经出版社审定。原书及相关内容的权利归相应权利人所有。请支持正版，引用请以原著为准。本站提供阅读与下载不代表授予转载、改编、再版或分发许可。
-
-本译稿沿用原书内容顺序。索引和页边数字指英文版印刷页码，中文 PDF 独立编页。详见[译本说明](../progress.html)。
-
-### 版权联系与下架
-
-如您是权利人或其代理人，认为本站网页或 PDF 侵犯了您的合法权益，请[联系本站申请更正或下架](https://github.com/ShepherdWYQ/Beyond-the-Science-of-Reading/issues/new?title=%E7%89%88%E6%9D%83%E4%B8%8E%E4%B8%8B%E6%9E%B6%E8%AF%B7%E6%B1%82&body=%E8%AF%B7%E5%A1%AB%E5%86%99%E6%B6%89%E5%8F%8A%E7%9A%84%E9%A1%B5%E9%9D%A2%E7%BD%91%E5%9D%80%E6%88%96%20PDF%20%E9%A1%B5%E7%A0%81%E3%80%81%E6%B6%89%E5%8F%8A%E7%9A%84%E4%BD%9C%E5%93%81%E5%8F%8A%E5%B8%8C%E6%9C%9B%E9%87%87%E5%8F%96%E7%9A%84%E6%8E%AA%E6%96%BD%E3%80%82%E6%AD%A4%E5%A4%84%E5%85%AC%E5%BC%80%E5%8F%AF%E8%A7%81%EF%BC%8C%E8%AF%B7%E5%8B%BF%E6%8F%90%E4%BE%9B%E7%A7%81%E4%BA%BA%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%E3%80%81%E8%AF%81%E4%BB%B6%E6%88%96%E6%8E%88%E6%9D%83%E6%96%87%E4%BB%B6%E3%80%82)。请注明相关网址或 PDF 页码、涉及的作品及希望采取的措施。收到通知后，我会尽快核实并视情况更正、移除相关内容或停止提供下载。
-
-此链接会打开 GitHub 的公开反馈页面，需要登录。请勿公开提交身份证件、授权文件、私人联系方式或其他敏感信息。
+本简体中文译稿沿用原书内容顺序，索引和页边数字指原书印刷页码。中文 PDF 有独立的连续页码。

@@ -21,7 +21,7 @@ next_title: "关于作者"
 
 - 缺勤，[8](Chapter-1.html#p8), [27](Chapter-1.html#p27)
 - 学业成绩差距，[140](Chapter-6.html#p140)–[141](Chapter-6.html#p141), [193](Chapter-9.html#p193)–[194](Chapter-9.html#p194)
-- 动手活动，对其的误解，[46](Chapter-2.html#p46)–[47](Chapter-2.html#p47)
+- 对动手活动的误解，[46](Chapter-2.html#p46)–[47](Chapter-2.html#p47)
 - 非裔美国人历史标准，[155](Chapter-7.html#p155)–[156](Chapter-7.html#p156)
 - ARC Core 课程研究，[108](Chapter-4.html#p108)
 - 人工智能，[52](Chapter-2.html#p52), [55](Chapter-2.html#p55), [56](Chapter-2.html#p56)
@@ -150,7 +150,7 @@ next_title: "关于作者"
 
 <div class="folio" id="p228" data-page="228" aria-label="原书第228页"></div>
 
-- 文盲对人生的影响，[10](Chapter-1.html#p10)–[12](Chapter-1.html#p12)
+- 缺乏读写能力对人生的影响，[10](Chapter-1.html#p10)–[12](Chapter-1.html#p12)
 - 监禁与读写能力低下，[11](Chapter-1.html#p11)
 - 思想灌输，可接受与不可接受的区别，[164](Chapter-7.html#p164)–[165](Chapter-7.html#p165), [169](Chapter-7.html#p169)
 - 作推断，[10](Chapter-1.html#p10)–[11](Chapter-1.html#p11), [22](Chapter-1.html#p22), [50](Chapter-2.html#p50), [56](Chapter-2.html#p56)
@@ -256,7 +256,7 @@ next_title: "关于作者"
   - 与长时记忆的关系，[46f](Chapter-2.html#p46)
   - 瞬时信息效应，[118](Chapter-5.html#p118), [120](Chapter-5.html#p120)
   - 写作对工作记忆的要求，[127](Chapter-5.html#p127)–[130](Chapter-5.html#p130)
-- 精英主义（meritocracy），[142](Chapter-6.html#p142), [144](Chapter-6.html#p144)
+- 才绩主义（meritocracy），[142](Chapter-6.html#p142), [144](Chapter-6.html#p144)
 - 阅读投入模型（MORE）课程，[104](Chapter-4.html#p104)–[107](Chapter-4.html#p107)
 - 自由妈妈（Moms for Liberty），[159](Chapter-7.html#p159)–[160](Chapter-7.html#p160)
 - 提高学习动机，[5](Introduction.html#p5)
@@ -276,7 +276,7 @@ next_title: "关于作者"
   - 认知科学的看法，[90](Chapter-4.html#p90)
   - 批评者与争议，[1](Introduction.html#p1)–[2](Introduction.html#p2), [14](Chapter-1.html#p14), [17](Chapter-1.html#p17)–[19](Chapter-1.html#p19), [34](Chapter-1.html#p34)–[35](Chapter-1.html#p35)
   - 用于解码，[3](Introduction.html#p3)
-  - 显性、系统教学的益处，[141](Chapter-6.html#p141)–[142](Chapter-6.html#p142)
+  - 明确、系统教学的益处，[141](Chapter-6.html#p141)–[142](Chapter-6.html#p142)
   - 改进，[27](Chapter-1.html#p27)–[28](Chapter-1.html#p28)
   - 重要性，[14](Chapter-1.html#p14)–[16](Chapter-1.html#p16)
   - 立法，[35](Chapter-1.html#p35)
@@ -349,7 +349,7 @@ next_title: "关于作者"
 - 自我测验的有效性，[53](Chapter-2.html#p53)
 - 句子的概念，[133](Chapter-5.html#p133)–[135](Chapter-5.html#p135)
 - 句子层面的教学与活动，[132](Chapter-5.html#p132)
-- 谢克高地（Shaker Heights）的学校，[138](Chapter-6.html#p138)–[140](Chapter-6.html#p140), [153](Chapter-6.html#p153)–[154](Chapter-6.html#p154)
+- 谢克海茨（Shaker Heights）的学校，[138](Chapter-6.html#p138)–[140](Chapter-6.html#p140), [153](Chapter-6.html#p153)–[154](Chapter-6.html#p154)
 - 技能与策略教学法，[100](Chapter-4.html#p100)
 - 通过教育促进社会流动，[140](Chapter-6.html#p140)
 - 社会研究课程标准
@@ -426,7 +426,7 @@ next_title: "关于作者"
   - 写作造成的认知超负荷，[129](Chapter-5.html#p129)–[130](Chapter-5.html#p130)
   - 难度，[114](Chapter-5.html#p114)–[116](Chapter-5.html#p116), [127](Chapter-5.html#p127), [132](Chapter-5.html#p132)
   - 对写作的恐惧，[126](Chapter-5.html#p126)
-  - 写好的条件，[126](Chapter-5.html#p126)–[130](Chapter-5.html#p130)
+  - 写好文章的条件，[126](Chapter-5.html#p126)–[130](Chapter-5.html#p130)
   - 作为学习方式与作为技能的比较，[114](Chapter-5.html#p114)–[116](Chapter-5.html#p116)
   - 修正不切实际的期望，[206](Chapter-9.html#p206)–[207](Chapter-9.html#p207)
 - 写作教学
